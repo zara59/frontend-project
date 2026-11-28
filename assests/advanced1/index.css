@@ -1,0 +1,239 @@
+body{
+    background-color: white;
+    overflow-x: hidden;
+    margin: auto;
+}
+
+#background{
+    display: flex; 
+    background-color: white;
+    width: 100%;
+    margin-top: -12%;
+
+}
+.new-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#logo{
+    align-content: center;
+    margin-top: -20%;
+    margin-right: 5%;
+    width: 60%;
+}
+#top{
+    font-weight: 300;
+    font-size: 26px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+#explain{
+    margin-top: -2%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 100;
+    line-height: 220%;
+    color: rgb(132, 132, 132);
+    font-size: 10px;
+    letter-spacing: 3%;
+    
+}
+#ios{
+    border: none;
+    border-radius: 15px;
+    padding: 9px 7px 9px 7px;
+    background-color: rgba(62, 157, 129, 0.972);
+    color: white;
+    font-size: 100;
+    justify-content: space-between;
+    margin-bottom: 30%;
+    margin-top: 5%;
+}
+#laptop{
+    border: none;
+    border-radius: 15px;
+    padding: 9px 9px 9px 9px;
+    background-color: rgba(3, 83, 231, 0.972);
+    color: white;
+    font-size: 100;
+    justify-content: space-between;
+}
+
+
+#gadgets{
+    justify-content: center;
+    margin-left: 15%;
+}
+.track{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: 200%;
+
+}
+#snipets{
+    font-weight: 300;
+    font-size: 26px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.devices{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 10%;
+    margin-top: 10%;
+    gap: 2px;
+}
+.write-up{
+    display: flex;
+    flex-direction: column;
+    padding-right: 60px;
+}
+#search{
+    font-weight: 200;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#sync{
+    font-weight: 200;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#complete{
+    font-weight: 200;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 100%;
+} 
+.middle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#anywhere{
+    font-weight: 200;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 5%;
+}
+#gadgets{
+    margin-top: 5%;
+}
+.over-view{
+    text-align: center;
+}
+#work-flow{
+    font-weight: 200;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 5%;
+}
+.underneath{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10%;
+    gap: 2px;
+}
+#blacklist{
+    font-weight: 200;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 5%;
+}
+#text{
+    font-weight: 200;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 5%;
+}
+#sneak{
+    font-weight: 200;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 5%;
+}
+.sponsor-ship{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: space-;
+    margin-bottom: 20%;
+    flex-wrap: wrap;
+}
+.spans {
+    width: 20%;
+    justify-content: space-around;
+    gap: -2px;
+}
+.beneath{
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 1%;
+}
+#clipboard{
+    font-weight: 300;
+    font-size: 26px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#beneath-logo{
+    margin-right: 60%;
+}
+.lower{
+    text-align: center;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: rgba(204, 204, 204, 0.737);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+}
+
+
+.beneath-logo {
+    display: flex;
+    flex-direction: column;
+    width: 5%;
+    top: 25%;
+}
+.figures {
+    display: flex;
+    gap: 30px;
+    white-space: nowrap;
+    text-align: center;
+    justify-content: space-between;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+
+} 
+.guide{
+    padding-top: 5%;
+
+}
+
+.social-media{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: space-around;
+}
+#laptop:hover{
+    background-color: rgb(2, 141, 255);
+    color: rgba(180, 198, 210, 0.672);
+    cursor: pointer;
+}
+#ios:hover{
+    background-color: rgb(12, 32, 17);
+    color: rgba(194, 228, 194, 0.672);
+    cursor: pointer;
+}

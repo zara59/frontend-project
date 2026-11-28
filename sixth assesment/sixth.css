@@ -49,6 +49,8 @@ img{
     border: 10%;
     margin-bottom: 10%;
     cursor: pointer;
+     border-top: 2px solid black;
+     border-bottom: 2px solid black;
   
 }
 .first-part{
@@ -82,10 +84,13 @@ img{
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(2, 1fr);
     width: fit-content;
+   
 }
 .followers{
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px solid black;
+    border-top: 0px;
 }
 #stars{
     display: flex;
@@ -115,6 +120,9 @@ img{
 .sponsorship{
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     border: 2px solid black;
+    border-top: 0px;
+    border-left: 0px;
 }
 
 .joined{
@@ -139,6 +147,9 @@ img{
 .mentorship{
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        border: 2px solid black;
+    border-top: 0px;
+    border-bottom: 0px;
 }
 
 
@@ -159,6 +170,10 @@ img{
 .Graduation{
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       border: 2px solid black;
+    border-top: 0px;
+    border-bottom: 0px;
+    border-left: 0px;
 }
 .rise-arrow{
      display: flex;
