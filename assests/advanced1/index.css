@@ -8,7 +8,7 @@ body{
     display: flex; 
     background-color: white;
     width: 100%;
-    margin-top: -12%;
+    margin-top: -15%;
 
 }
 .new-info{
@@ -20,7 +20,7 @@ body{
 }
 #logo{
     align-content: center;
-    margin-top: -20%;
+    margin-top: -5%;
     margin-right: 5%;
     width: 60%;
 }
@@ -48,7 +48,7 @@ body{
     color: white;
     font-size: 100;
     justify-content: space-between;
-    margin-bottom: 30%;
+    margin-bottom: 10%;
     margin-top: 5%;
 }
 #laptop{
@@ -92,6 +92,8 @@ body{
     display: flex;
     flex-direction: column;
     padding-right: 60px;
+    margin-bottom: 10%;
+    
 }
 #search{
     font-weight: 200;
@@ -120,26 +122,29 @@ body{
     font-weight: 200;
     font-size: 18px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin-bottom: 5%;
+    margin-bottom: 4%;
 }
 #gadgets{
     margin-top: 5%;
 }
 .over-view{
     text-align: center;
+    margin-bottom: 15%;
+    
 }
 #work-flow{
     font-weight: 200;
     font-size: 18px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin-bottom: 5%;
+    margin-bottom: 2%;
 }
 .underneath{
-    margin-top: 5%;
     display: flex;
     justify-content: space-around;
     margin-bottom: 10%;
+    margin-top: -10%;
     gap: 2px;
+    height: 30%;
 }
 #blacklist{
     font-weight: 200;
@@ -203,7 +208,7 @@ footer{
 .beneath-logo {
     display: flex;
     flex-direction: column;
-    width: 5%;
+    width: 5%; 
     top: 25%;
 }
 .figures {
